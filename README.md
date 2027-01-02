@@ -1,3 +1,4 @@
+![Data Analyst Banner](./Prathamesh%20Desai%20Data%20Analytics%20Banner.png)
 
 # Hi there! 👋 I'm Prathamesh
 
